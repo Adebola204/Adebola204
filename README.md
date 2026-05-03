@@ -18,8 +18,8 @@
   Data cleaning, exploratory data analysis (EDA), dashboards, and insights generation
 
 * 📫 How to reach me:
-  Email: *adebolam222@gmail.com*
-  LinkedIn: *(https://www.linkedin.com/in/adebola-adepoju-684997275?utm_source=share_via&utm_content=profile&utm_medium=member_android)*
+  * Email: **adebolam222@gmail.com**
+  * LinkedIn: *(https://www.linkedin.com/in/adebola-adepoju-684997275)*
 
 * ⚡ Fun fact:
   I enjoy finding hidden patterns in data that tell powerful stories 📈
